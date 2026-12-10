@@ -83,15 +83,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nav__actions{display:flex;align-items:center;gap:1.2rem}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.8rem;border-radius:999px;font-weight:600;font-size:.95rem;white-space:nowrap;transition:transform 180ms ease,box-shadow 180ms ease}
     .btn:hover{transform:translateY(-2px)}
-    .btn--primary{background:linear-gradient(135deg,#ed6fa9,#f29bc0);color:#fff;box-shadow:0 26px 55px -26px rgba(237,111,169,.75)}
+    .btn--primary{background:#c84281;color:#fff}
     .btn--ghost{background:rgba(255,255,255,.85);color:#2a6dd4;border:1px solid rgba(62,76,107,.09)}
     .btn--sm{padding:.68rem 1.35rem;font-size:.85rem}
     @media(max-width:1024px){.nav__links,.nav__actions .nav__phone,.nav__actions .btn{display:none}}
     .hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;padding-top:5rem}
     .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;transform:scale(1.04)}
-    .hero-overlay{position:absolute;inset:0;background:radial-gradient(120% 130% at 12% 0%,rgba(42,109,212,.34) 0%,rgba(42,109,212,.78) 100%)}
+    .hero-overlay{position:absolute;inset:0;background:radial-gradient(75% 65% at 50% 52%,rgba(24,58,122,.74) 0%,rgba(24,58,122,.6) 55%,rgba(42,109,212,.32) 100%)}
     .hero__content{position:relative;z-index:2;text-align:center;padding:clamp(3rem,8vw,6rem) 1.25rem;max-width:64rem}
-    .hero__kicker{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+    .hero__kicker{font-size:1.05rem;font-weight:500;color:rgba(255,255,255,.92)}
+    .hero__title em{display:block;color:#ffc2db}
     .hero__title{margin-top:1.2rem;color:#ffffff;font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.04;font-size:clamp(2.5rem,7vw,4.6rem)}
     .hero__lead{margin:1.4rem auto 0;max-width:46rem;color:rgba(255,255,255,.9);font-size:clamp(1.05rem,2vw,1.3rem)}
     .hero__title .hero__kicker{display:flex;justify-content:center;margin-bottom:1.2rem;line-height:1.7}
@@ -465,7 +466,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <section id="o-mnie" class="section wrap" aria-labelledby="o-mnie-title">
       <div class="about">
         <div class="about__media reveal">
-          <div class="blob" aria-hidden="true"></div>
           <div class="about__photo">
             <img src="assets/img/justyna.jpeg" alt="Justyna Wysogląd – fizjoterapeutka dziecięca w gabinecie FIZJOKIDS w Wadowicach" width="640" height="800" loading="lazy" decoding="async">
           </div>
@@ -606,7 +606,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <path d="M12 2a4 4 0 0 1 4 4c0 1.6-.9 3-2.2 3.6A3 3 0 0 1 15 12.5c0 .8-.3 1.5-.8 2a3 3 0 0 1 1.8 3.5 3.5 3.5 0 1 1-5.5.5"/>
         </svg>
       </span>
-            <span class="method-num" aria-hidden="true">01</span>
           </div>
           <h3>Integracja Sensoryczna</h3>
           <span class="method-tag">3–12 lat</span>
@@ -628,7 +627,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <path d="M12 12c-2.5 0-4 1.5-4 4h8c0-2.5-1.5-4-4-4Z"/>
         </svg>
       </span>
-            <span class="method-num" aria-hidden="true">02</span>
           </div>
           <h3>Terapia metodą NDT-Bobath</h3>
           <span class="method-tag">Od niemowlęctwa</span>
@@ -651,7 +649,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <circle cx="9.2" cy="4.2" r="0.9"/>
         </svg>
       </span>
-            <span class="method-num" aria-hidden="true">03</span>
           </div>
           <h3>Trójpłaszczyznowa Terapia Stóp</h3>
           <span class="method-tag">2–14 lat</span>
@@ -674,7 +671,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <path d="M12 11v2"/>
         </svg>
       </span>
-            <span class="method-num" aria-hidden="true">04</span>
           </div>
           <h3>Taping Medyczny</h3>
           <span class="method-tag">W każdym wieku</span>
@@ -697,7 +693,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <path d="M18 8a2 2 0 0 1 2 2v4a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-1.5"/>
         </svg>
       </span>
-            <span class="method-num" aria-hidden="true">05</span>
           </div>
           <h3>TMPI</h3>
           <span class="method-tag">Dzieci i dorośli</span>

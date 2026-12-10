@@ -13,13 +13,6 @@
   function onScroll() {
     var y = window.scrollY;
 
-    if (!REDUCED) {
-      var heroBg = document.getElementById('hero-image');
-      if (heroBg) {
-        heroBg.style.transform = 'scale(1.04) translateY(' + Math.min(y * 0.08, 60) + 'px)';
-      }
-    }
-
     if (topBar) {
       if (y > 40) topBar.classList.add('is-scrolled');
       else topBar.classList.remove('is-scrolled');

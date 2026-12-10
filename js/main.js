@@ -215,6 +215,7 @@
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (!form.reportValidity()) return;
       var fd = new FormData(form);
       var subject = encodeURIComponent('Zapytanie ze strony FIZJOKIDS');
       var body = encodeURIComponent(

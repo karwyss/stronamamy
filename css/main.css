@@ -504,6 +504,9 @@ small { font-size: 0.85em; }
 .consult-card__icon--accent { background: linear-gradient(135deg, var(--accent), #F29BC0); }
 .consult-card__icon--teal { background: linear-gradient(135deg, var(--teal), #7FC7F7); }
 .consult-card h3 { font-size: 1.7rem; font-weight: 600; }
+.consult-card p { margin-top: 1rem; }
+.consult-list a, .text-link { text-decoration: underline; text-underline-offset: 3px; }
+.text-link { color: var(--teal); font-weight: 600; }
 .consult-list { margin-top: 1.4rem; display: grid; gap: 0.7rem; }
 .consult-list li { display: flex; align-items: flex-start; gap: 0.7rem; font-size: 0.97rem; color: var(--ink); }
 .consult-list li .tick {
@@ -609,7 +612,7 @@ small { font-size: 0.85em; }
 .section--featured .eyebrow { color: var(--accent-2); }
 .section--featured .section-title { color: var(--cream); }
 .section--featured .section-sub { color: rgba(255, 255, 255, 0.82); }
-.eye_brow {display: none !important;}
+.hero__title .hero__kicker { display: flex; justify-content: center; margin-bottom: 1.2rem; line-height: 1.7; text-shadow: none; }
 
 .featured-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 3rem; }
 .feature-card {

@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://fizjokidswadowice.pl/sitemap.xml
+Sitemap: https://www.fizjokidswadowice.pl/sitemap.xml
